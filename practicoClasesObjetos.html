@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Clase Alumno</title>
+</head>
+
+<body>
+
+<script>
+
+// Alumnos    
+class Alumno {
+    constructor(nombre, apellido, edad, rut, carrera, semestre, promedio) {
+        this.nombre = nombre;
+        this.apellido = apellido;
+        this.edad = edad;
+        this.rut = rut;
+        this.carrera = carrera;
+        this.semestre = semestre;
+        this.promedio = promedio;
+    }
+
+    mostrarDatos() {
+        document.write("<h2>Datos del Alumno</h2>");
+        document.write("Nombre: " + this.nombre + " " + this.apellido + "<br>");
+        document.write("Edad: " + this.edad + "<br>");
+        document.write("RUT: " + this.rut + "<br>");
+        document.write("Carrera: " + this.carrera + "<br>");
+        document.write("Semestre: " + this.semestre + "<br>");
+        document.write("Promedio: " + this.promedio + "<br><br>");
+    }
+};
+
+
+// Banda Musical
+class bandasMusicales {
+    constructor(nombre ,numIntegrantes, numDiscos, genMusical, fundado){
+        
+        this.nombre = nombre;
+        this.numIntegrantes = numIntegrantes;
+        this.numDiscos = numDiscos;
+        this.genMusical = genMusical;
+        this.fundado = fundado;
+    }
+
+    mostrarDatos() {
+
+        document.write("<h2>Banda musical</h2>");
+        document.write("Nombre: " + this.nombre + "<br>");
+        document.write("N.Integrantes: " + this.numIntegrantes + "<br>");
+        document.write("N.Dicos: " + this.numDiscos + "<br>");
+        document.write("Genero: " + this.genMusical + "<br>");
+        document.write("Fundado en: " + this.fundado + "<br>");
+
+    }
+}
+
+// Perro
+class Perro {
+    constructor(nombre, raza, años, patas, ladra){
+
+        this.nombre = nombre;
+        this.raza = raza;
+        this.años = años;
+        this.patas = patas; 
+        this.ladra = ladra;
+    }
+
+    mostrarDatos(){
+
+        document.write("<h2>Perros</h2>");
+        document.write("nombre: " + this.nombre + "<br>");
+        document.write("Raza: " + this.raza + "<br>");
+        document.write("Años: " + this.años + "<br>");
+        document.write("patas: " + this.patas + "<br>");
+        document.write("ladra: " + this.ladra + "<br>");
+    }
+}
+
+
+//Alumnos
+const alumnos = [];
+
+alumnos.push(
+    new Alumno("María", "González", 22, "9.876.543-2", "Ingeniería Civil", 7, 6.1)
+);
+
+alumnos.push(
+    new Alumno("Juan", "Pérez", 21, "12.345.678-9", "Ingeniería Informática", 5, 5.8)
+);
+
+alumnos.forEach(almacenAlumno => almacenAlumno.mostrarDatos());
+
+
+// Banda musical
+const bandaMusical = [];
+
+bandaMusical.push(
+    new bandasMusicales("the stroke", 4, 10,"Rock", 1990)
+);
+
+bandaMusical.push(
+    new bandasMusicales("franz ferdinand", 5, 20," Inde-Rock", 1988)
+);
+
+bandaMusical.forEach(almacenBanda => almacenBanda.mostrarDatos());
+
+
+//Perro
+const perros = [];
+
+perros.push(
+    new Perro("loki", "pastor elaman", 5, 4, "Guau")
+);
+
+perros.push(
+    new Perro("Rocke","Kilterrier", 2, 4,"Guau Guauu")
+);
+
+perros.forEach(almacenDog => almacenDog.mostrarDatos());
+
+</script>
+
+</body>
+</html>
+
+
